@@ -11,6 +11,7 @@ Vengo de 16 años en gestión comercial y seguridad industrial y hoy me especial
 ### 📂 Proyectos destacados
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
+| [lab-sinuriver-plataforma](https://github.com/josebrettlugo/lab-sinuriver-plataforma) | Plataforma web atacada en tres configuraciones para medir cada control: XSS, CSRF, clickjacking e inyección SQL, con 48 pruebas de base de datos y escaneo con OWASP ZAP (trabajo en equipo) | Python, Flask, PostgreSQL, Playwright, OWASP ZAP |
 | [lab-sinuriver](https://github.com/josebrettlugo/lab-sinuriver) | Tienda web segura con 20 pruebas automáticas: CSRF, encabezados HTTP, Argon2id, cifrado por columna, RBAC y RLS | Python, Flask, PostgreSQL, TLS 1.3 |
 | [trama-ctf-programming](https://github.com/josebrettlugo/trama-ctf-programming) | Los 3 retos de Programming que diseñé y programé para TRAMA CTF 2026: automatización interactiva, ingeniería inversa de protocolo binario y predicción de MT19937 | Python |
 | [sistema-facturacion-python](https://github.com/josebrettlugo/sistema-facturacion-python) | Sistema de facturación por capas con transacciones, validación de RUT y exportación a Excel | Python, SQLite, openpyxl |
