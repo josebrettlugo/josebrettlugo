@@ -22,7 +22,7 @@ Vengo de 16 años en gestión comercial y seguridad industrial y hoy me especial
 
 ### 🏅 Logros
 - 1er lugar · CTF Metaverso Talca
-- 5to lugar entre 100 equipos · CTF HACK7 ENDGAME (diciembre 2026), compitiendo solo
+- 5to lugar entre 100 equipos · CTF HACK7 ENDGAME (diciembre 2026), compitiendo solo como "Y si gano" · 23 de 52 retos resueltos
 - Asistente al 1er y al II Congreso IA LATAM 2026
 
 ### 📫 Contacto
