@@ -21,6 +21,7 @@ Vengo de 16 años en gestión comercial y seguridad industrial y hoy me especial
 | Huawei ICT Competition 2026–2027 | Competidor del Computing Track | openEuler, openGauss, Kunpeng |
 
 ### 🏅 Logros
+- 1er lugar · CTF Metaverso Talca, 1er Ciclo de Charlas CTF de SecureHex (julio 2026), en equipo
 - 5to lugar entre 100 equipos · CTF HACK7 ENDGAME (diciembre 2026), compitiendo solo como "Y si gano" · 23 de 52 retos resueltos
 - Asistente al 1er y al II Congreso IA LATAM 2026
 
